@@ -1,0 +1,20 @@
+Sheep Rescue Game Modifications by Hector Negre Urban (u231914)
+
+These are the changes I made to the original project:
+
+- Added progressive difficulty: every 15 seconds sheep spawn faster 
+  to make the game more challenging over time.
+
+- Each sheep now spawns with a slightly different speed so not all 
+  of them move the same way, which makes it harder to predict.
+
+- Added a combo system: if you hit 3 sheep in a row the next shot 
+  becomes a triple shot covering left, center and right. If a sheep 
+  escapes the combo resets, so you cant just spam the spacebar.
+
+- Fixed a bug where one sheep falling counted as two in the score.
+
+- Changed the background music to a contry song (I think it fits better in the scene).
+
+- Tuned some values like shoot speed and machine movement to make 
+  the game feel better to play.
